@@ -1,0 +1,89 @@
+.title{
+    /* background-color: #ffd700; */
+    min-width: 100vw;
+}
+.forecast {
+    background-color: rgba(145, 149, 153, 0.695);
+    margin: 5px;
+    border-radius: 5px;
+}
+.app {
+  min-height: 100vh;
+  min-width: 100vw;
+  transition: all 0.3s ease;
+}
+.forecast:hover{
+    background-color: rgba(145, 149, 153, 0.402);
+}
+.light-mode {
+  background: linear-gradient(to bottom, #87ceeb, #e0f7ff);
+  min-height: 100vh;
+  position: relative;
+}
+.dark-mode{
+    background: linear-gradient(to bottom, #00152d, #00152d9c);
+    color: white;
+    min-height: 100vh;
+    position: relative;
+}
+
+
+
+.toggle-switch {
+  width: 70px;
+  height: 35px;
+  background-color: #ccc;
+  border-radius: 50px;
+  position: relative;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.toggle-switch.active {
+  background-color: #333;
+}
+.toggle-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  pointer-events: none; /* so clicking works on toggle */
+}
+
+.toggle-icon.sun {
+  left: 8px;
+}
+
+.toggle-icon.moon {
+  right: 8px;
+  color: #ffd700; /* optional golden color for moon */
+}
+.toggle-circle {
+  width: 30px;
+  height: 30px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2.5px;
+  left: 3px;
+  transition: all 0.3s ease;
+}
+
+.toggle-switch.active .toggle-circle {
+  left: 37px;
+}
+
+
+
+
+
+
+.sun-sky {
+  position: absolute;
+  top: 80px;
+  left: 40px;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, #ffd700, #ff9900);
+  border-radius: 50%;
+}
